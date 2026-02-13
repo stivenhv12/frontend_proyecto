@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+
+<header>
+    <h2>RentalTools</h2>
+    <div>
+        <span id="usuarioInfo"></span>
+        <button class="btn-danger" onclick="logout()">Cerrar sesión</button>
+    </div>
+</header>
+
+<div class="container">
+    <h3>Panel Principal</h3>
+    <button class="btn-primary" onclick="window.location.href='herramientas.html'">
+        Ver Herramientas
+    </button>
+
+    <button class="btn-primary" onclick="window.location.href='reservas.html'">
+        Ver Reservas
+    </button>
+</div>
+
+<script src="js/auth.js"></script>
+<script src="js/dashboard.js"></script>
+
+</body>
+</html>
+
+
+

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Reservas</title>
+    <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Crear Reserva</h2>
+
+    <form id="reservaForm">
+        <input type="number" id="herramientaId" placeholder="ID Herramienta" required>
+        
+        <input type="date" id="fechaInicio" required>
+        
+        <input type="date" id="fechaFin" required>
+
+        <button type="submit">Reservar</button>
+    </form>
+
+    <p id="mensaje" style="margin-top: 10px;"></p>
+
+    <hr>
+
+    <h3>Mis Reservas</h3>
+    <button onclick="cargarReservas()">Cargar Reservas</button>
+
+    <ul id="listaReservas"></ul>
+
+    <br>
+    <a href="dashboard.html">Volver</a>
+</div>
+
+<script src="reservas.html"></script>
+
+</body>
+</html>
